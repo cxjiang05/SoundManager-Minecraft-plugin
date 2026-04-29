@@ -1,0 +1,4 @@
+name: soundManager
+version: 1.0
+main: me.diisu.soundManager.SoundManager
+api-version: '1.21'
